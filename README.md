@@ -4,6 +4,12 @@
 
 Fuzzy-pick an open Terminal.app window from a list and bring it to the front.
 
+![tw window picker](assets/screenshot.png)
+
+Type to filter — matching is **exact/substring** (`fzf --exact`), so typing
+`helios` narrows straight to the `helios` windows instead of matching scattered
+letters across every line.
+
 ## How it works
 
 1. AppleScript enumerates all Terminal.app windows, emitting `index ⭾ tabCount ⭾ name` per line.
